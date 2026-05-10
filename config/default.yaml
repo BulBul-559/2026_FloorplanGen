@@ -1,0 +1,13 @@
+pipeline:
+  input_dir: data
+  output_dir: results
+
+projection:
+  resolution_m_per_pixel: 0.025
+  step_m: 0.2
+  top_z_m: null
+  bottom_z_m: 0.0
+  sample_density_scale: 1.6
+
+preview:
+  tile_size_px: 360

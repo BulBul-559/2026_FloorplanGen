@@ -1,0 +1,17 @@
+data/*
+!data/.gitkeep
+results/*
+!results/.gitkeep
+
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+.venv
+.conda-env
+.env
+.env.*
+.python-version
+
+.DS_Store
+Thumbs.db

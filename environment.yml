@@ -1,0 +1,15 @@
+name: sceneprocess
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - pillow
+  - scipy
+  - trimesh
+  - pygltflib
+  - pyyaml
+  - pip
+  - pip:
+      - sionna
